@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Customer support for Hyphen, formerly Ledgr.">
+  <title>Hyphen Support</title>
+  <style>
+    @font-face { font-family: "Literata"; src: url("assets/fonts/Literata[opsz,wght].ttf") format("truetype"); font-style: normal; font-weight: 200 900; font-display: swap; }
+    @font-face { font-family: "Literata"; src: url("assets/fonts/Literata-Italic[opsz,wght].ttf") format("truetype"); font-style: italic; font-weight: 200 900; font-display: swap; }
+    :root { --paper: #f8f3e9; --surface: #f1ebdf; --ink: #28231f; --muted-ink: #74665a; --copper: #9e5430; --hairline: rgba(40, 35, 31, .14); }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: Literata, Georgia, serif; font-size: 17px; line-height: 1.7; }
+    a { color: var(--copper); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--copper); outline-offset: 3px; }
+    .shell { width: min(100% - 40px, 760px); margin: 0 auto; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 0 25px; border-bottom: 1px solid var(--hairline); }
+    .brand { color: var(--ink); font-size: 1.55rem; font-weight: 700; letter-spacing: -.03em; text-decoration: none; }
+    .period { color: var(--copper); }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: .94rem; }
+    nav a { color: var(--ink); }
+    nav a[aria-current="page"] { color: var(--copper); font-weight: 700; }
+    .pulse { display: grid; grid-template-columns: repeat(3, 9px); gap: 4px 6px; flex: 0 0 auto; }
+    .pulse span { width: 9px; height: 4px; border-radius: 99px; background: var(--ink); }
+    .pulse span:nth-child(1) { opacity: .24; } .pulse span:nth-child(2) { opacity: .62; } .pulse span:nth-child(3) { opacity: .18; } .pulse span:nth-child(4) { opacity: .88; } .pulse span:nth-child(5) { height: 5px; background: var(--copper); } .pulse span:nth-child(6) { opacity: .34; } .pulse span:nth-child(7) { opacity: .42; } .pulse span:nth-child(8) { opacity: .16; } .pulse span:nth-child(9) { opacity: .52; }
+    main { padding: 68px 0 50px; }
+    .eyebrow { margin: 0 0 10px; color: var(--copper); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2 { font-weight: 600; line-height: 1.18; letter-spacing: -.035em; }
+    h1 { max-width: 13ch; margin: 0; font-size: clamp(2.55rem, 10vw, 4.7rem); }
+    h2 { margin: 56px 0 14px; font-size: 1.62rem; }
+    p, li { max-width: 68ch; } p { margin: 0 0 18px; } ol, ul { padding-left: 1.3em; margin: 0 0 18px; } li + li { margin-top: 8px; }
+    .lede { margin-top: 25px; color: var(--muted-ink); font-size: 1.17rem; }
+    .updated { margin-top: 24px; color: var(--muted-ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .87rem; }
+    .callout { margin: 36px 0 6px; padding: 23px 25px; border-left: 4px solid var(--copper); background: var(--surface); } .callout p:last-child { margin-bottom: 0; }
+    footer { padding: 28px 0 40px; border-top: 1px solid var(--hairline); color: var(--muted-ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .87rem; }
+    @media (max-width: 540px) { .shell { width: min(100% - 32px, 760px); } .masthead { align-items: flex-start; padding-top: 21px; } .pulse { display: none; } main { padding-top: 48px; } h2 { margin-top: 44px; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="Hyphen privacy policy">Hyphen<span class="period">.</span></a>
+      <nav aria-label="Site navigation">
+        <a href="./">Privacy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+      <div class="pulse" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </header>
+
+    <main>
+      <p class="eyebrow">Hyphen, formerly Ledgr</p>
+      <h1>Support</h1>
+      <p class="lede">Get help with Hyphen, the new name for Ledgr.</p>
+      <p class="updated">Last updated: July 28, 2026</p>
+
+      <section aria-labelledby="request">
+        <h2 id="request">Start a support request</h2>
+        <p>Email <a href="mailto:cwhitelam70@gmail.com?subject=Hyphen%20support%20request">cwhitelam70@gmail.com</a> with a short description of what you need help with. To help us understand a technical issue, include your Hyphen version, device model, iOS version, and the steps that led to the issue.</p>
+        <p>Please do not include your writing or Apple account credentials in an email.</p>
+      </section>
+
+      <section aria-labelledby="topics">
+        <h2 id="topics">What we can help with</h2>
+        <ul>
+          <li>Signing in with Apple</li>
+          <li>Using Hyphen and optional sync</li>
+          <li>Voice-transcription permissions</li>
+          <li>Reporting a technical problem</li>
+          <li>Privacy questions and account or data requests</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="deletion">
+        <h2 id="deletion">Account deletion and data requests</h2>
+        <p>To request account deletion in the app, open Settings and select <strong>Delete Account</strong>. If you need help completing that step or want to make another account or data request, email <a href="mailto:cwhitelam70@gmail.com?subject=Hyphen%20account%20or%20data%20request">Hyphen support</a> and state the request in the subject line.</p>
+        <p>Deletion processing can take time to propagate through service systems, including backups and logs.</p>
+      </section>
+
+      <aside class="callout" aria-labelledby="privacy">
+        <h2 id="privacy">Privacy information</h2>
+        <p>Read the <a href="./">Hyphen Privacy Policy</a> for information about Sign in with Apple, optional sync, voice transcription, technical diagnostics, and your choices.</p>
+      </aside>
+    </main>
+
+    <footer>Hyphen, formerly Ledgr · <a href="./">Privacy</a></footer>
+  </div>
+</body>
+</html>
